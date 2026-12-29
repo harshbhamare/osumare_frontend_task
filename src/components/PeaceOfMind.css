@@ -1,0 +1,22 @@
+.peace-of-mind {
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+.peace-of-mind__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.peace-of-mind__description {
+  max-inline-size: 48rem;
+  margin-block-start: 1rem;
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.5rem);
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.peace-of-mind__actions {
+  margin-block-start: 2rem;
+}

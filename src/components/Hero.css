@@ -1,0 +1,59 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  overflow: clip;
+  padding-block-start: clamp(3rem, 8vw, 7.5rem);
+  padding-block-end: clamp(3rem, 6vw, 5.5rem);
+  background-color: var(--color-surface);
+  background-image:
+    radial-gradient(
+      circle at 82% 28%,
+      rgba(128, 187, 255, 0.28) 0%,
+      rgba(128, 187, 255, 0.08) 32%,
+      rgba(255, 255, 255, 0) 62%
+    ),
+    linear-gradient(to right, rgba(0, 12, 26, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 12, 26, 0.028) 1px, transparent 1px);
+  background-size: 100% 100%, 10rem 10rem, 10rem 10rem;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero__title {
+  max-inline-size: 56rem;
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(1.875rem, 1.2rem + 2.4vw, 3rem);
+  line-height: 1.4;
+  color: var(--color-heading);
+}
+
+.hero__highlight {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.hero__subtitle {
+  max-inline-size: 56rem;
+  margin-block-start: 1rem;
+  font-size: clamp(1rem, 0.85rem + 0.6vw, 1.5rem);
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.hero__actions {
+  margin-block-start: 2rem;
+}
+
+.hero__image {
+  inline-size: 100%;
+  max-inline-size: 49.8125rem;
+  block-size: auto;
+  aspect-ratio: 797 / 539;
+  margin-block-start: clamp(2.5rem, 5vw, 4.5rem);
+}
